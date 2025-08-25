@@ -1,0 +1,15 @@
+[
+    {
+        "Employee_id": 1,
+        "name": "virendra singh",
+        "adhar": 510962573405,
+        "pan": "654654",
+        "phone_no": 6398749375,
+        "email": "veersingh16400@gmail.com",
+        "address": "adsgfdh",
+        "designation": "manager",
+        "Branch": "jaipur",
+        "date_of_joining": "5135132",
+        "status": "active"
+    }
+]

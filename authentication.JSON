@@ -1,0 +1,68 @@
+[
+    {
+        "user_id": "veer2006",
+        "password": "9568",
+        "account_no": 1,
+        "role": "customer"
+    },
+    {
+        "user_id": "rohit2025",
+        "password": "1234",
+        "account_no": 2,
+        "role": "customer"
+    },
+    {
+        "user_id": "ananya07",
+        "password": "5678",
+        "account_no": 3,
+        "role": "customer"
+    },
+    {
+        "user_id": "arjun99",
+        "password": "2468",
+        "account_no": 4,
+        "role": "customer"
+    },
+    {
+        "user_id": "priya22",
+        "password": "1357",
+        "account_no": 5,
+        "role": "customer"
+    },
+    {
+        "user_id": "suresh88",
+        "password": "4321",
+        "account_no": 6,
+        "role": "customer"
+    },
+    {
+        "user_id": "neha19",
+        "password": "9999",
+        "account_no": 7,
+        "role": "customer"
+    },
+    {
+        "user_id": "aman11",
+        "password": "8080",
+        "account_no": 8,
+        "role": "customer"
+    },
+    {
+        "user_id": "simran25",
+        "password": "2020",
+        "account_no": 9,
+        "role": "customer"
+    },
+    {
+        "user_id": "tahir",
+        "password": "123456",
+        "account_no": 11,
+        "role": "customer"
+    },
+    {
+        "user_id": "singh001",
+        "password": "1234",
+        "account_no": 12,
+        "role": "customer"
+    }
+]
