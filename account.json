@@ -154,5 +154,21 @@
         "marital_status": "single",
         "status": "active",
         "date_of_opening": "2025-08-25"
+    },
+    {
+        "account_no": 12,
+        "holder_name": "ajay420",
+        "adhar": 12345678,
+        "pan_no": "123456789",
+        "age": 0,
+        "DOB": "2025-10-15",
+        "gender": "male",
+        "phone": 9568774893,
+        "email": "ajay420@gmail.com",
+        "account_type": "current",
+        "balance": 500,
+        "marital_status": "single",
+        "status": "active",
+        "date_of_opening": "2025-10-15"
     }
 ]
